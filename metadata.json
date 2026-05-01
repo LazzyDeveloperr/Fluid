@@ -1,0 +1,6 @@
+{
+  "name": "Liquid Distortion Image Plane",
+  "description": "A stunning interactive fluid distortion effect using React, Three.js, and GLSL shaders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
